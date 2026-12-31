@@ -1,0 +1,6 @@
+qdrant-client[fastembed]>=1.14.2
+fastapi
+uvicorn
+pydantic
+httpx
+pytest
